@@ -1,0 +1,41 @@
+{
+    "packages": [
+        {
+            "type": "library",
+            "name": "BambuUtility",
+            "target": "bambu-utility",
+            "sources": [ "Sources/Utility" ],
+            "cflags": [ "--std=gnu++20" ]
+        },
+        {
+            "type": "executable",
+            "name": "BambuColors",
+            "target": "bambu-colors",
+            "sources": [ "Sources/Colors" ]
+        },
+        {
+            "type": "executable",
+            "name": "BambuAssembler",
+            "target": "bambu-build",
+            "sources": [ "Sources/Assembler" ],
+            "cflags": [ "--std=gnu++20" ],
+            "requires": [ "BambuUtility" ]
+        },
+        {
+            "type": "executable",
+            "name": "BambuMachine",
+            "target": "bambu-machine",
+            "sources": [ "Sources/Machine" ],
+            "cflags": [ "--std=gnu++20" ],
+            "requires": [ "BambuUtility", "SDL3" ]
+        }
+    ],
+    "dependencies": [
+        {
+            "name": "SDL3",
+            "includes": [ "include" ],
+            "libpaths": [ "lib" ],
+            "libraries": [ "SDL3" ]
+        }
+    ]
+}

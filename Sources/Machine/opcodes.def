@@ -1,0 +1,36 @@
+// T = Target
+// R = Register
+// I = Immediate
+// V = Register or Immediate
+// N = Nothing
+
+OPCODE(MOV,     RV)
+OPCODE(LDB,     RV)
+OPCODE(LDR,     RV)
+OPCODE(STB,     RV)
+OPCODE(STR,     RV)
+OPCODE(PUSH,    V)
+OPCODE(POP,     R)
+OPCODE(GET,     RI)
+OPCODE(ADD,     RV)
+OPCODE(SUB,     RV)
+OPCODE(MUL,     RV)
+OPCODE(DIV,     RV)
+OPCODE(NEG,     R)
+OPCODE(AND,     RV)
+OPCODE(OR,      RV)
+OPCODE(NOT,     R)
+OPCODE(XOR,     RV)
+OPCODE(SHL,     RV)
+OPCODE(SHR,     RV)
+OPCODE(JZE,     RV)
+OPCODE(JNZ,     RV)
+OPCODE(JLT,     RV)
+OPCODE(JLE,     RV)
+OPCODE(JGT,     RV)
+OPCODE(JGE,     RV)
+OPCODE(JMP,     V)
+OPCODE(CALL,    V)
+OPCODE(INT,     V)
+OPCODE(RET,     N)
+OPCODE(HLT,     N)

@@ -1,0 +1,19 @@
+# Forge generated directory
+.forge
+.forge_debug
+
+# Editor
+/.cache
+/.clangd
+/.idea
+/.vs
+/.vscode
+/.zed
+
+# OS specific
+.DS_Store
+
+# Bambu generated files
+
+*.fnt
+*.bin
